@@ -15,6 +15,9 @@ app.use(express.json());
 connectDB();
 
 // API :- http://localhost:5000/api/auth
+app.get("/", (req, res) => {
+    res.send("Backend server is running successfully!");
+});
 app.use("/api/auth", registerRouter);
 app.use("/api/auth", loginRouter);
 
